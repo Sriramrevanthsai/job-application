@@ -218,6 +218,3 @@ http://localhost:3001
 
 Screenshots are available in the `Screenshots/` folder.
 
-## Author
-
-Original project by `nikhilmalakar`, updated for local development and working role-based flows.
