@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9fe792bb.css",
+    "main.js": "/static/js/main.e435d978.js",
+    "static/media/logo.jpeg": "/static/media/logo.2eec802192c918ab0e04.jpeg",
+    "static/media/banner_1.png": "/static/media/banner_1.028a54c525b09fbec971.png",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.9fe792bb.css",
+    "static/js/main.e435d978.js"
+  ]
+}

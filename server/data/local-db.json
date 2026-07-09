@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "userName": "Codex Test",
+      "userEmail": "codex-test-2020209570@local.test",
+      "userPassword": "$2a$10$HRU8AnrvnwK5dJP.pIfa4esnKYbm2ErveGp9pNPAozHSZ4ZH6YF/y",
+      "gender": "Other",
+      "address": "Local",
+      "role": "candidate",
+      "isAssigned": false,
+      "applications": [],
+      "_id": "710b5774f4ec2d231550e159"
+    },
+    {
+      "userName": "Sriram Revanth Sai",
+      "userEmail": "sriramrevanthsai5@gmail.com",
+      "userPassword": "$2a$10$u3Wne2lisVyv85i6VD8tU.50zAn3J8mRVQ9hczMmLFy2Jl59K5h4G",
+      "gender": "Male",
+      "address": "kuravi",
+      "role": "candidate",
+      "isAssigned": false,
+      "applications": [],
+      "_id": "15014846bd23766d55a55290"
+    },
+    {
+      "userName": "Sriram Revanth sai",
+      "userEmail": "sriramrevanthsai2005@gmail.com",
+      "userPassword": "$2a$10$AzBui304pNubmTqZ8FcoW.UiNjjV6QiGbGjVB/5D4z5F2vxODN4iC",
+      "gender": "Male",
+      "address": "gg",
+      "role": "recruiter",
+      "isAssigned": false,
+      "applications": [],
+      "_id": "d6d8cec057dc4ca4fed44a96"
+    },
+    {
+      "userName": "Employer Test",
+      "userEmail": "employer-1716985693@local.test",
+      "userPassword": "$2a$10$7zM5RQJ3snaVu.BtVu7CFOZbgcYH4RpGC62zE5eAuRnDR8ViFwhqK",
+      "gender": "Male",
+      "address": "Local",
+      "role": "employer",
+      "isAssigned": false,
+      "applications": [],
+      "_id": "f02965c50404818a461120d2"
+    }
+  ],
+  "jobs": [
+    {
+      "jobID": "z2yedcmrdb0csr",
+      "jobTitle": "QA Automation Engineer",
+      "employmentType": "Full Time",
+      "location": "Bengaluru",
+      "salary": "12",
+      "description": "Build and maintain automated test suites for the ATS platform.",
+      "applicationForm": {
+        "question": [
+          "Do you have Selenium experience?"
+        ],
+        "answer": [
+          "Yes"
+        ]
+      },
+      "_id": "a2afd2b608b0952b41bbd57e"
+    }
+  ],
+  "applications": [],
+  "recruiters": []
+}
